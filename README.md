@@ -118,3 +118,7 @@ Veritabanı 90 günlük saklamada yaklaşık 30 MB'ta dengelenir. Bu, satır boy
 - APFS klonlarının paylaştığı bloklar kesin olarak bölüştürülemez. Bir klasörün toplamı, silindiğinde boşalacak yerden büyük olabilir.
 - Belgeler, Masaüstü gibi klasörleri tararken macOS izin sorar. İzin verilmeyen yerler "Tarama notları"nda listelenir.
 - "Sürekli büyüyen süreç belleği" en az 20 dakika, "Alışılmadık kullanım" en az bir günlük kayıt ister.
+
+## Lisans
+
+[MIT](LICENSE)
